@@ -1,0 +1,122 @@
+/* GENEL AYARLAR */
+body {
+  background-color: #0a0a0a; /* Kapkaranlık arka plan */
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* ÖZEL RENK PALETİ */
+:root {
+  --neon-orange: #ff5e00;
+  --dark-card: #141414;
+  --dark-hover: #1f1f1f;
+}
+
+.text-orange {
+  color: var(--neon-orange) !important;
+}
+
+.bg-dark-custom {
+  background-color: #000000 !important; /* Navbar için tam siyah */
+}
+
+/* BUTONLAR (Bootstrap'i Eziyoruz) */
+.btn-orange {
+  background: var(--neon-orange);
+  color: #fff;
+  border: none;
+  font-weight: 700;
+  padding: 10px 30px;
+  border-radius: 50px; /* Yuvarlak modern butonlar */
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn-orange:hover {
+  background: #ff7b00;
+  transform: translateY(-3px); /* Hafif yukarı kalkma efekti */
+  box-shadow: 0 5px 15px rgba(255, 94, 0, 0.4); /* Neon parlama */
+  color: white;
+}
+
+.btn-outline-light {
+  border-radius: 50px;
+  padding: 10px 30px;
+  font-weight: 600;
+  border-width: 2px;
+}
+
+.btn-outline-light:hover {
+  background-color: #fff;
+  color: #000;
+  transform: translateY(-3px);
+}
+
+/* KART TASARIMLARI */
+.card-custom {
+  background-color: var(--dark-card);
+  border: 1px solid #333;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.card-custom:hover {
+  transform: translateY(-10px); /* Havada asılı kalma hissi */
+  border-color: var(--neon-orange); /* Kenarları turuncu yap */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+  filter: brightness(0.8); /* Resimleri biraz karartalım, yazı parlasın */
+  transition: 0.3s;
+}
+
+.card-custom:hover .card-img-top {
+  filter: brightness(1); /* Üzerine gelince parlasın */
+}
+
+/* FORM ALANLARI */
+.form-control {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  color: #fff;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.form-control:focus {
+  background-color: #222;
+  color: #fff;
+  border-color: var(--neon-orange);
+  box-shadow: 0 0 10px rgba(255, 94, 0, 0.2);
+}
+
+.form-label {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #ccc;
+}
+
+/* HERO SECTION (Ana Sayfa) */
+.hero-overlay {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3), #0a0a0a);
+}
+
+/* NAVBAR ÇİZGİSİ */
+.border-neon {
+  border-bottom: 2px solid var(--neon-orange) !important;
+}
+.form-card {
+  background-color: #141414; /* Tam siyahın bi tık açığı */
+  border: 1px solid #333;
+  box-shadow: 0 0 15px rgba(255, 94, 0, 0.1); /* Hafif turuncu gölge */
+}
+
+.form-card h4 {
+  border-bottom: 1px solid #333;
+  padding-bottom: 10px;
+}

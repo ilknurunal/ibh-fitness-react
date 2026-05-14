@@ -1,0 +1,28 @@
+{
+  "programs": [
+    {
+      "id": "1",
+      "title": "Göğüs & Arka Kol",
+      "desc": "Bench Press ve Triceps odaklı güç antrenmanı.",
+      "duration": "45 Dk",
+      "img": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400",
+      "details": "1. Bench Press (4x10)\n2. Incline Dumbbell Press (3x12)\n3. Cable Fly (3x15)\n4. Triceps Pushdown (3x12)\n5. Skullcrusher (3x10)"
+    },
+    {
+      "title": "Sırt & Ön Kol",
+      "desc": "Lat Pulldown ve Barbell Row ile geniş sırtlar.",
+      "duration": "50 Dk",
+      "details": "1. Lat Pulldown (4x12)\n2. Barbell Row (3x10)\n3. Deadlift (3x8)\n4. Barbell Curl (3x12)\n5. Hammer Curl (3x12)",
+      "img": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=400",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "title": "Bacak Günü",
+      "desc": "Asla atlanmaması gereken Squat günü.",
+      "duration": "60 Dk",
+      "img": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400",
+      "details": "1. Squat (4x10)\n2. Leg Press (3x12)\n3. Leg Extension (3x15)\n4. Lunge (3x12 Her Bacak)\n5. Calf Raise (4x20)"
+    }
+  ]
+}
